@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EduConnectRubén — Catálogo Oficial de 16 Carreras Técnicas</title>
+  <meta name="description" content="Academia Educativa EduConnectRubén: 16 carreras técnicas gratuitas hasta Nivel Técnico Medio II organizadas en 4 áreas, 64 semestres y 320 módulos.">
+  <meta property="og:title" content="EduConnectRubén — 16 Carreras Técnicas Gratuitas">
+  <meta property="og:description" content="Aprende un oficio o carrera práctica gratis: Tecnología, Negocios, Oficios Técnicos y Creatividad.">
+  <meta property="og:image" content="images/og-preview.png">
+  <link rel="manifest" href="instalar/manifest.json">
+  <meta name="theme-color" content="#991b1b">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="apple-touch-icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="index.html" class="brand" aria-label="Inicio EduConnectRubén">
+        <img src="images/logo.png" alt="Escudo" class="brand-logo" onerror="this.style.display='none'">
+        <div class="brand-text">
+          <span class="brand-name">EduConnectRubén</span>
+          <span class="brand-sub">16 Carreras Técnicas Gratuitas</span>
+        </div>
+      </a>
+
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-links">
+        <svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/>
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="#carreras" class="nav-link active">Carreras</a>
+        <a href="public.html" class="nav-link">Descargas PDF</a>
+        <a href="tercer_grupo.html" class="nav-link">Multimedia</a>
+        <a href="#recursos-drive" class="nav-link">Google Drive</a>
+        <a href="login.html" class="nav-link nav-link--primary">Aulas Virtuales</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero principal -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-eyebrow">Educación 100% gratuita · Edición Oficial 2026</p>
+          <h1>Elige tu carrera técnica y empieza hoy</h1>
+          <p class="hero-lead">
+            Academia Educativa «EduConnectRubén». Encuentra fácilmente tu área, revisa qué aprenderás en cada semestre y entra directo a las carpetas oficiales de estudio.
+          </p>
+
+          <form class="search-box" id="search-form" role="search" onsubmit="return false;">
+            <span id="search-icon-slot" aria-hidden="true"></span>
+            <label for="career-search" class="sr-only">Buscar carrera, código o tema</label>
+            <input
+              type="search"
+              id="career-search"
+              class="search-input"
+              placeholder="Buscar carrera (ej. IA, Cocina, Redes)"
+              autocomplete="off"
+            >
+            <button type="button" class="search-clear" id="search-clear" aria-label="Limpiar búsqueda"></button>
+          </form>
+        </div>
+
+        <div class="hero-stats" aria-label="Resumen del catálogo">
+          <div class="stat-tile">
+            <div class="stat-value" id="stat-areas">4</div>
+            <div class="stat-label">Áreas temáticas</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-value" id="stat-carreras">16</div>
+            <div class="stat-label">Carreras técnicas</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-value" id="stat-semestres">64</div>
+            <div class="stat-label">Semestres (Técnico Medio II)</div>
+          </div>
+          <div class="stat-tile">
+            <div class="stat-value" id="stat-temas">1,600</div>
+            <div class="stat-label">Temas proyectados</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accesos rápidos a los 3 portales existentes -->
+    <section class="section-tight" aria-labelledby="portales-heading">
+      <div class="container">
+        <div class="section-header" style="margin-bottom: 1rem;">
+          <div>
+            <h2 class="section-title" id="portales-heading">Accesos rápidos</h2>
+            <p class="section-sub">Entra directo a los materiales actuales o a tu aula virtual.</p>
+          </div>
+        </div>
+
+        <div class="portals-grid">
+          <a href="public.html" class="portal-card" id="portal-descargas">
+            <span class="portal-icon portal-icon--blue" id="ico-portal-pdf"></span>
+            <div class="portal-body">
+              <h3>Descargas Libres (PDF)</h3>
+              <p>Descarga los temas completos de Sistemas Informáticos sin necesidad de registro.</p>
+              <span class="portal-tag">Acceso libre · Para todos</span>
+            </div>
+          </a>
+
+          <a href="tercer_grupo.html" class="portal-card" id="portal-multimedia">
+            <span class="portal-icon portal-icon--amber" id="ico-portal-media"></span>
+            <div class="portal-body">
+              <h3>Explicación Multimedia</h3>
+              <p>Refuerza cada tema con video, audio, presentaciones y material explicativo.</p>
+              <span class="portal-tag">Video · Audio · Presentación</span>
+            </div>
+          </a>
+
+          <a href="login.html" class="portal-card" id="portal-aula">
+            <span class="portal-icon portal-icon--green" id="ico-portal-login"></span>
+            <div class="portal-body">
+              <h3>Aulas Virtuales</h3>
+              <p>Espacio privado para estudiantes, docentes y administración matriculada.</p>
+              <span class="portal-tag">Solo estudiantes y docentes</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo de las 16 carreras -->
+    <section class="section" id="carreras" aria-labelledby="carreras-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="carreras-heading">Catálogo de las 16 carreras</h2>
+            <p class="section-sub">Filtra por estado de publicación o por área para encontrar tu carrera en segundos.</p>
+          </div>
+        </div>
+
+        <div class="filters-bar" role="region" aria-label="Filtros de carreras">
+          <span class="filter-label">Estado:</span>
+          <button type="button" class="filter-chip active" data-filter="all" id="filter-all">Todas (16)</button>
+          <button type="button" class="filter-chip" data-filter="lista" id="filter-lista">Lista (1)</button>
+          <button type="button" class="filter-chip" data-filter="ola1" id="filter-ola1">Ola 1 (5)</button>
+          <button type="button" class="filter-chip" data-filter="ola2" id="filter-ola2">Ola 2 (4)</button>
+          <button type="button" class="filter-chip" data-filter="ola3" id="filter-ola3">Ola 3 (6)</button>
+          <span class="filter-label" style="margin-left: 0.5rem;">Área:</span>
+          <button type="button" class="filter-chip" data-area="A" id="area-chip-a">Tecnología</button>
+          <button type="button" class="filter-chip" data-area="B" id="area-chip-b">Negocios</button>
+          <button type="button" class="filter-chip" data-area="C" id="area-chip-c">Oficios</button>
+          <button type="button" class="filter-chip" data-area="D" id="area-chip-d">Creatividad</button>
+          <span class="results-info" id="results-info">Mostrando 16 de 16 carreras</span>
+        </div>
+
+        <div id="catalog-container">
+          <div class="empty-state">Cargando catálogo de carreras...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Accesos directos a Google Drive -->
+    <section class="section" id="recursos-drive" aria-labelledby="drive-heading" style="padding-top: 0.5rem;">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <h2 class="section-title" id="drive-heading">Carpetas oficiales en Google Drive</h2>
+            <p class="section-sub">Acceso directo a la carpeta raíz, plantillas maestras, identidad visual y la edición publicada de IA.</p>
+          </div>
+        </div>
+
+        <div class="drive-grid" id="drive-resources"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <h3>Academia Educativa «EduConnectRubén»</h3>
+        <p class="footer-quote" id="footer-quote">
+          «Educar gratis no reduce el valor del conocimiento: lo multiplica en cada hogar, cada taller y cada negocio que nace con él.»
+        </p>
+      </div>
+      <div class="footer-meta">
+        <div><strong>Fundador y Autor:</strong> Prof. Rubén Condori Lazo</div>
+        <div><strong>Alcance:</strong> 4 Áreas × 4 Carreras · 64 Semestres · 320 Módulos · 1,600 Temas</div>
+        <div><strong>Distribución:</strong> 100% Gratuita · Primera Edición, Diciembre de 2026 · Bolivia</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/icons.js"></script>
+  <script src="js/catalogo.js"></script>
+  <script src="./instalar/pwa.js"></script>
+</body>
+</html>
